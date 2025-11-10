@@ -16,8 +16,8 @@ importers:
         specifier: ^1.4.2
         version: 1.4.2
       '@paddle/paddle-node-sdk':
-        specifier: ^2.8.0
-        version: 2.8.0
+        specifier: ^3.3.0
+        version: 3.3.0
       '@radix-ui/react-accordion':
         specifier: ^1.2.10
         version: 1.2.11(@types/react-dom@19.1.6(@types/react@19.1.8))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
@@ -438,9 +438,9 @@ packages:
   '@paddle/paddle-js@1.4.2':
     resolution: {integrity: sha512-pY9jYS+g3vk6ecc7GbCsVSuBEo1Yh+hxYE4i2XoY5/ZBAZLuCkQi/80hOmSBkFoaETohOpDmurILlQdgUHUcvw==}
 
-  '@paddle/paddle-node-sdk@2.8.0':
-    resolution: {integrity: sha512-7SeFdE1k8j4Lme0A4SvPh3ak2e4HLtmTwsxEcQeWWSwy3vcwMSoE8hpHKGkqgHWdLV71FKFCMn9RYJFtbUb4Zg==}
-    engines: {node: '>=18'}
+  '@paddle/paddle-node-sdk@3.3.0':
+    resolution: {integrity: sha512-di/eXGFjmzt6eHharQ04JM5tEvE6QClw4Jzhahti8oQree5QwUDUk53mNsNTJIVHxT8P4S3RcwTA92+QB9ZYpQ==}
+    engines: {node: '>=20'}
 
   '@radix-ui/number@1.1.1':
     resolution: {integrity: sha512-MkKCwxlXTgz6CFoJx3pCwn07GKp36+aZyu/u2Ln2VrA5DcdyCZkASEDBTd8x5whTQQL5CiYf4prXKLcgQdv29g==}
@@ -2901,7 +2901,7 @@ snapshots:
 
   '@paddle/paddle-js@1.4.2': {}
 
-  '@paddle/paddle-node-sdk@2.8.0': {}
+  '@paddle/paddle-node-sdk@3.3.0': {}
 
   '@radix-ui/number@1.1.1': {}
 
